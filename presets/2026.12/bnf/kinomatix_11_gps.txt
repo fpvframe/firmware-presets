@@ -1,0 +1,144 @@
+#$ TITLE: KinomatiX 11 – GPS (Beta)
+#$ FIRMWARE_VERSION: 2026.12
+#$ CATEGORY: BNF
+#$ STATUS: EXPERIMENTAL
+#$ KEYWORDS: fpvframe, kinomatix 11, gps
+#$ AUTHOR: FPVFRAME.CH
+#$ DESCRIPTION: Our tune for the KinomatiX 11 with GPS and compass. Set up your modes, ports, failsafe and compass calibration yourself.
+#$ WARNING: Beta: tested in the simulator, not flown yet.
+
+feature GPS
+set mag_hardware = AUTO
+beacon RX_SET
+set gyro_lpf1_static_hz = 0
+set dyn_notch_q = 500
+set dyn_notch_min_hz = 20
+set dyn_notch_max_hz = 300
+set gyro_lpf1_dyn_min_hz = 0
+set rc_smoothing_setpoint_cutoff = 10
+set blackbox_sample_rate = 1/2
+set motor_idle = 500
+set dshot_bidir = ON
+set small_angle = 180
+set osd_vbat_pos = 470
+set osd_rssi_pos = 2294
+set osd_link_quality_pos = 183
+set osd_tim_2_pos = 440
+set osd_current_pos = 2501
+set osd_mah_drawn_pos = 2324
+set osd_craft_name_pos = 2510
+set osd_gps_speed_pos = 2469
+set osd_gps_lon_pos = 0
+set osd_gps_lat_pos = 32
+set osd_gps_sats_pos = 2100
+set osd_home_dir_pos = 2127
+set osd_home_dist_pos = 2094
+set osd_flight_dist_pos = 2082
+set osd_altitude_pos = 2086
+set osd_warnings_pos = 6473
+set osd_avg_cell_voltage_pos = 2516
+set osd_disarmed_pos = 2410
+set rpm_filter_q = 700
+set rpm_filter_min_hz = 50
+set rpm_filter_fade_range_hz = 25
+set gyro_lpf1_type = PT1
+set gyro_lpf1_dyn_max_hz = 500
+set gyro_lpf1_dyn_expo = 5
+set gyro_lpf2_type = PT1
+set gyro_lpf2_static_hz = 500
+set gyro_notch1_hz = 0
+set gyro_notch1_cutoff = 0
+set gyro_notch2_hz = 0
+set gyro_notch2_cutoff = 0
+set dyn_notch_count = 3
+set rpm_filter_harmonics = 3
+set rpm_filter_weights = 100,100,100
+set rpm_filter_lpf_hz = 150
+profile 0
+set dterm_lpf1_dyn_min_hz = 0
+set dterm_lpf1_type = BIQUAD
+set dterm_lpf2_static_hz = 0
+set iterm_relax_cutoff = 5
+set p_pitch = 84
+set i_pitch = 90
+set f_pitch = 225
+set p_roll = 81
+set i_roll = 86
+set f_roll = 216
+set p_yaw = 81
+set i_yaw = 86
+set f_yaw = 216
+set feedforward_smooth_factor = 18
+set feedforward_boost = 5
+set simplified_master_multiplier = 180
+set simplified_i_gain = 60
+set simplified_d_gain = 160
+set simplified_d_max_gain = 0
+set simplified_pitch_d_gain = 90
+set d_roll = 86
+set d_max_roll = 86
+set d_pitch = 88
+set d_max_pitch = 88
+set d_max_advance = 7
+set iterm_windup = 80
+set tpa_low_rate = 0
+set angle_limit = 55
+set feedforward_averaging = OFF
+set d_max_gain = 37
+set d_yaw = 0
+set d_max_yaw = 0
+set dterm_lpf1_static_hz = 75
+set dterm_lpf1_dyn_max_hz = 150
+set dterm_lpf1_dyn_expo = 5
+set dterm_lpf2_type = PT1
+set dterm_notch_hz = 0
+set dterm_notch_cutoff = 0
+set vbat_sag_compensation = 0
+set pid_at_min_throttle = ON
+set anti_gravity_gain = 80
+set anti_gravity_cutoff_hz = 5
+set anti_gravity_p_gain = 100
+set acc_limit = 0
+set acc_limit_yaw = 0
+set iterm_rotation = OFF
+set iterm_relax = RP
+set iterm_relax_type = SETPOINT
+set pidsum_limit = 500
+set pidsum_limit_yaw = 400
+set yaw_lowpass_hz = 100
+set throttle_boost = 5
+set throttle_boost_cutoff = 15
+set feedforward_transition = 0
+set feedforward_jitter_factor = 7
+set feedforward_max_rate_limit = 90
+set feedforward_yaw_hold_gain = 15
+set feedforward_yaw_hold_time = 100
+set tpa_mode = D
+set tpa_rate = 65
+set tpa_breakpoint = 1350
+set tpa_low_breakpoint = 1050
+set tpa_low_always = OFF
+set motor_output_limit = 100
+set thrust_linear = 0
+rateprofile 0
+set roll_srate = 45
+set pitch_srate = 35
+set yaw_srate = 25
+set thr_hover = 50
+set rates_type = ACTUAL
+set quickrates_rc_expo = OFF
+set roll_rc_rate = 20
+set pitch_rc_rate = 20
+set yaw_rc_rate = 20
+set roll_expo = 30
+set pitch_expo = 45
+set yaw_expo = 45
+set throttle_limit_type = OFF
+set throttle_limit_percent = 100
+set roll_rate_limit = 1998
+set pitch_rate_limit = 1998
+set yaw_rate_limit = 1998
+set thr_mid = 50
+set thr_expo = 0
+battery_profile 0
+set osd_framerate_hz = 12

@@ -1,0 +1,138 @@
+#$ TITLE: StickiX 3 inch – Basic (Beta)
+#$ FIRMWARE_VERSION: 2026.12
+#$ CATEGORY: BNF
+#$ STATUS: EXPERIMENTAL
+#$ KEYWORDS: fpvframe, stickix 3, basic
+#$ AUTHOR: FPVFRAME.CH
+#$ DESCRIPTION: Our tune for the StickiX 3 inch: PIDs, filters, rates and OSD. Set up your modes, ports, receiver and failsafe yourself.
+#$ WARNING: Beta: tested in the simulator, not flown yet.
+
+feature TELEMETRY
+feature LED_STRIP
+beacon RX_SET
+led 0 0,0::A:0
+led 1 1,0::A:0
+led 2 2,0::A:0
+led 3 3,0::A:0
+led 4 6,0::A:0
+led 5 7,0::A:0
+led 6 8,0::A:0
+led 7 9,0::A:0
+mode_color 6 0 11
+mode_color 6 1 3
+set dyn_notch_count = 1
+set dyn_notch_q = 500
+set dyn_notch_max_hz = 700
+set dshot_bidir = ON
+set osd_vbat_pos = 2098
+set osd_link_quality_pos = 2232
+set osd_tim_2_pos = 2485
+set osd_current_pos = 2465
+set osd_craft_name_pos = 2474
+set dyn_notch_min_hz = 150
+set gyro_lpf1_type = PT1
+set gyro_lpf1_static_hz = 250
+set gyro_lpf1_dyn_min_hz = 250
+set gyro_lpf1_dyn_max_hz = 500
+set gyro_lpf1_dyn_expo = 5
+set gyro_lpf2_type = PT1
+set gyro_lpf2_static_hz = 500
+set gyro_notch1_hz = 0
+set gyro_notch1_cutoff = 0
+set gyro_notch2_hz = 0
+set gyro_notch2_cutoff = 0
+set rpm_filter_harmonics = 3
+set rpm_filter_weights = 100,100,100
+set rpm_filter_q = 500
+set rpm_filter_min_hz = 100
+set rpm_filter_fade_range_hz = 50
+set rpm_filter_lpf_hz = 150
+profile 0
+set p_pitch = 24
+set i_pitch = 39
+set f_pitch = 65
+set p_roll = 24
+set i_roll = 39
+set f_roll = 66
+set p_yaw = 24
+set i_yaw = 39
+set f_yaw = 66
+set simplified_master_multiplier = 55
+set simplified_i_gain = 90
+set simplified_d_gain = 75
+set simplified_d_max_gain = 0
+set simplified_pitch_d_gain = 90
+set simplified_pitch_pi_gain = 95
+set d_roll = 12
+set d_max_roll = 12
+set d_pitch = 12
+set d_max_pitch = 12
+set d_max_advance = 7
+set iterm_windup = 80
+set tpa_low_rate = 0
+set angle_limit = 55
+set feedforward_averaging = OFF
+set feedforward_smooth_factor = 25
+set d_max_gain = 37
+set d_yaw = 0
+set d_max_yaw = 0
+set dterm_lpf1_type = PT1
+set dterm_lpf1_static_hz = 75
+set dterm_lpf1_dyn_min_hz = 75
+set dterm_lpf1_dyn_max_hz = 150
+set dterm_lpf1_dyn_expo = 5
+set dterm_lpf2_type = PT1
+set dterm_lpf2_static_hz = 150
+set dterm_notch_hz = 0
+set dterm_notch_cutoff = 0
+set vbat_sag_compensation = 0
+set pid_at_min_throttle = ON
+set anti_gravity_gain = 80
+set anti_gravity_cutoff_hz = 5
+set anti_gravity_p_gain = 100
+set acc_limit = 0
+set acc_limit_yaw = 0
+set iterm_rotation = OFF
+set iterm_relax = RP
+set iterm_relax_type = SETPOINT
+set iterm_relax_cutoff = 15
+set pidsum_limit = 500
+set pidsum_limit_yaw = 400
+set yaw_lowpass_hz = 100
+set throttle_boost = 5
+set throttle_boost_cutoff = 15
+set feedforward_transition = 0
+set feedforward_jitter_factor = 7
+set feedforward_boost = 15
+set feedforward_max_rate_limit = 90
+set feedforward_yaw_hold_gain = 15
+set feedforward_yaw_hold_time = 100
+set tpa_mode = D
+set tpa_rate = 65
+set tpa_breakpoint = 1350
+set tpa_low_breakpoint = 1050
+set tpa_low_always = OFF
+set motor_output_limit = 100
+set thrust_linear = 0
+rateprofile 0
+set thr_mid = 25
+set thr_expo = 5
+set rates_type = ACTUAL
+set roll_rc_rate = 20
+set pitch_rc_rate = 20
+set yaw_rc_rate = 20
+set roll_expo = 30
+set pitch_expo = 45
+set yaw_expo = 45
+set roll_srate = 45
+set pitch_srate = 35
+set yaw_srate = 25
+set throttle_limit_type = SCALE
+set thr_hover = 25
+set quickrates_rc_expo = OFF
+set throttle_limit_percent = 100
+set roll_rate_limit = 1998
+set pitch_rate_limit = 1998
+set yaw_rate_limit = 1998
+battery_profile 0
+set osd_framerate_hz = 12

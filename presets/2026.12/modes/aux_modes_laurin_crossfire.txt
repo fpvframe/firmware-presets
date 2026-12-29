@@ -1,0 +1,29 @@
+#$ TITLE: AUX Modes Laurin – Crossfire (Beta)
+#$ FIRMWARE_VERSION: 2026.12
+#$ CATEGORY: MODES
+#$ STATUS: EXPERIMENTAL
+#$ KEYWORDS: fpvframe, aux modes, laurin, crossfire
+#$ AUTHOR: FPVFRAME.CH
+#$ DESCRIPTION: Laurin's AUX modes for Crossfire: ARM on AUX 1, ANGLE, ALTHOLD, POS HOLD, GPS RESCUE, BEEPER and FLIP OVER AFTER CRASH. Replaces all existing modes.
+#$ WARNING: Beta: tested in the simulator, not flown yet. ARM is on AUX 1: without propellers, check the Modes tab before you fly.
+
+aux 0 0 0 1300 2100 0 0
+aux 1 1 0 1700 2100 0 0
+aux 2 3 5 1300 2100 0 0
+aux 3 11 5 1700 2100 0 0
+aux 4 46 6 1700 2100 0 0
+aux 5 13 2 1700 2100 0 0
+aux 6 35 4 1700 2100 0 0
+aux 7 0 0 900 900 0 0
+aux 8 0 0 900 900 0 0
+aux 9 0 0 900 900 0 0
+aux 10 0 0 900 900 0 0
+aux 11 0 0 900 900 0 0
+aux 12 0 0 900 900 0 0
+aux 13 0 0 900 900 0 0
+aux 14 0 0 900 900 0 0
+aux 15 0 0 900 900 0 0
+aux 16 0 0 900 900 0 0
+aux 17 0 0 900 900 0 0
+aux 18 0 0 900 900 0 0
+aux 19 0 0 900 900 0 0
